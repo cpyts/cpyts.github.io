@@ -1,0 +1,923 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九一果冻麻花_手工果冻麻花礼盒_九一果冻麻花品牌官网</title>
+<meta name="description" content="九一果冻麻花官方品牌站，专注手工果冻麻花与麻花礼盒制作，提供口味解析、选购指南、门店信息与甜品资讯，让每一份九一果冻麻花都酥脆清甜。">
+<meta name="keywords" content="九一果冻麻花,手工果冻麻花,果冻麻花礼盒,九一麻花">
+<link rel="canonical" href="https://www.91guodongmashua.example/">
+<meta property="og:title" content="九一果冻麻花_手工果冻麻花礼盒_九一果冻麻花品牌官网">
+<meta property="og:description" content="九一果冻麻花官方品牌站，手工果冻麻花与礼盒制作、口味解析与选购指南。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f5bd3;
+  --brand-deep:#1f3f96;
+  --accent:#e8642c;
+  --accent-soft:#ffe6d8;
+  --ink:#1b2233;
+  --ink-soft:#4a5568;
+  --line:#dfe4ef;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,63,150,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{text-decoration:underline;}
+ul{margin:0;padding:0;list-style:none;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h1{font-size:clamp(1.7rem,4.2vw,2.9rem);letter-spacing:.02em;}
+h2{font-size:clamp(1.35rem,2.6vw,2rem);}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);}
+p{margin:0 0 1em;}
+.container{width:min(1140px,92vw);margin:0 auto;}
+
+/* 顶部 */
+.topbar{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 60%,#4d79e8);
+  color:#fff;
+  position:sticky;top:0;z-index:60;
+  box-shadow:0 4px 18px rgba(20,40,100,.18);
+}
+.topbar-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  font-size:clamp(1.15rem,2.2vw,1.45rem);
+  font-weight:800;color:#fff;letter-spacing:.06em;
+  display:flex;align-items:center;gap:.5rem;text-decoration:none;white-space:nowrap;
+}
+.logo::before{
+  content:"";width:.85rem;height:.85rem;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 4px rgba(232,100,44,.28);
+  flex:none;
+}
+.nav-toggle{
+  display:none;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.4);
+  color:#fff;font-size:1.1rem;padding:.35rem .7rem;border-radius:10px;cursor:pointer;
+}
+.nav{display:flex;gap:.35rem;flex-wrap:wrap;}
+.nav a{
+  color:#eaf0ff;padding:.4rem .75rem;border-radius:999px;font-size:.94rem;
+  transition:background .25s,color .25s,transform .25s;
+}
+.nav a:hover,.nav a:focus-visible{
+  background:rgba(255,255,255,.2);color:#fff;text-decoration:none;transform:translateY(-1px);outline:none;
+}
+.nav a:focus-visible{box-shadow:0 0 0 2px #fff;}
+.nav a.active{background:#fff;color:var(--brand-deep);font-weight:700;}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 460px at 82% -8%,rgba(232,100,44,.20),transparent 62%),
+    radial-gradient(900px 500px at 6% 108%,rgba(47,91,211,.18),transparent 60%),
+    linear-gradient(180deg,#ffffff,#f2f6ff);
+  padding:clamp(2rem,6vw,4.2rem) 0 clamp(2.2rem,5vw,3.6rem);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;
+}
+.hero-tag{
+  display:inline-block;background:var(--accent-soft);color:#a63c0c;
+  font-size:.82rem;font-weight:700;padding:.3rem .85rem;border-radius:999px;margin-bottom:1rem;
+  letter-spacing:.04em;
+}
+.hero h1 span{color:var(--brand);}
+.hero-lead{color:var(--ink-soft);font-size:clamp(1rem,1.5vw,1.08rem);max-width:46ch;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:2px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,91,211,.28);}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:#c8d5f7;}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none;}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.hero-figure{
+  border-radius:24px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid #e6ecfb;background:#fff;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem;
+}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.8rem .9rem;
+  box-shadow:0 4px 14px rgba(31,63,150,.06);
+}
+.stat b{display:block;font-size:clamp(1.15rem,2.2vw,1.45rem);color:var(--brand);letter-spacing:.02em;}
+.stat span{font-size:.8rem;color:var(--ink-soft);}
+
+/* 通用 section */
+.section{padding:clamp(2.4rem,6vw,4.4rem) 0;}
+.section-head{max-width:64ch;margin-bottom:2rem;}
+.section-head .eyebrow{
+  color:var(--accent);font-weight:800;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;
+  display:block;margin-bottom:.5rem;
+}
+.section-head p{color:var(--ink-soft);}
+
+/* 卡片网格 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 6px 18px rgba(31,63,150,.06);
+  transition:transform .3s,box-shadow .3s,border-color .3s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(31,63,150,.14);border-color:#c3d2f7;}
+.card img{border-radius:12px;margin-bottom:1rem;aspect-ratio:16/10;object-fit:cover;}
+.card h3{margin-bottom:.4rem;}
+.card p{color:var(--ink-soft);font-size:.94rem;margin-bottom:.9rem;flex:1;}
+.card .meta{font-size:.82rem;color:#6b7a97;display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;}
+.badge{
+  display:inline-block;background:#eef3ff;color:var(--brand-deep);font-size:.76rem;font-weight:700;
+  padding:.16rem .6rem;border-radius:999px;
+}
+
+/* 交互：点赞收藏 */
+.card-actions{display:flex;gap:.5rem;margin-top:.8rem;flex-wrap:wrap;}
+.mini-btn{
+  font-family:inherit;font-size:.82rem;font-weight:700;cursor:pointer;
+  border:1px solid var(--line);background:#fbfcff;color:var(--ink-soft);
+  border-radius:999px;padding:.36rem .85rem;transition:all .22s;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand);}
+.mini-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.mini-btn.liked{background:#ffeef1;border-color:#f5a3b0;color:#c8254a;}
+.mini-btn.faved{background:#fff5e6;border-color:#f0b567;color:#a45c00;}
+
+/* 筛选 */
+.filter-bar{
+  display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.6rem;
+}
+.chip{
+  font-family:inherit;font-size:.9rem;font-weight:600;cursor:pointer;
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.42rem 1.05rem;transition:all .22s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(47,91,211,.26);}
+.search-box{display:flex;gap:.5rem;flex:1;min-width:220px;max-width:420px;}
+.search-box input{
+  flex:1;font-family:inherit;font-size:.94rem;padding:.55rem 1rem;border-radius:999px;
+  border:1.5px solid var(--line);background:#fff;color:var(--ink);min-width:0;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,91,211,.14);}
+.empty-tip{
+  display:none;padding:1.6rem;text-align:center;color:var(--ink-soft);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);font-size:.94rem;
+}
+.empty-tip.show{display:block;}
+
+/* 工艺/时间线 */
+.timeline{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;position:relative;
+}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  position:relative;transition:border-color .25s,transform .25s;
+}
+.step:hover{border-color:#c3d2f7;transform:translateY(-4px);}
+.step .num{
+  width:2.1rem;height:2.1rem;border-radius:50%;background:var(--brand);color:#fff;
+  display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.95rem;
+  margin-bottom:.7rem;
+}
+.step h3{font-size:1.02rem;margin-bottom:.3rem;}
+.step p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+/* 数据条 */
+.quote-band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand));
+  color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:0 18px 40px rgba(31,63,150,.24);
+}
+.quote-band h2{color:#fff;}
+.quote-band p{color:#dbe6ff;margin-bottom:0;}
+.quote-band .quote-list{display:grid;gap:.7rem;}
+.quote-list li{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  border-radius:12px;padding:.7rem 1rem;font-size:.92rem;
+}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  transition:border-color .25s,box-shadow .25s;
+}
+.faq-item.open{border-color:#c3d2f7;box-shadow:0 10px 24px rgba(31,63,150,.10);}
+.faq-q{
+  width:100%;text-align:left;font-family:inherit;font-size:.98rem;font-weight:700;
+  background:none;border:none;padding:1rem 1.15rem;cursor:pointer;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-3px;}
+.faq-q .chev{transition:transform .3s;color:var(--brand);font-size:1.1rem;flex:none;}
+.faq-item.open .chev{transform:rotate(180deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .38s ease;
+  padding:0 1.15rem;color:var(--ink-soft);font-size:.93rem;
+}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.05rem;}
+
+/* 评价 */
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.review{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  box-shadow:0 6px 18px rgba(31,63,150,.06);transition:transform .3s;
+}
+.review:hover{transform:translateY(-5px);}
+.stars{color:#f0a500;letter-spacing:.1em;font-size:.95rem;}
+.review p{font-size:.93rem;color:var(--ink-soft);margin:.6rem 0 .9rem;}
+.reviewer{font-size:.85rem;color:#6b7a97;font-weight:700;}
+
+/* 表单/订阅 */
+.subscribe{
+  background:#fff;border:1px solid var(--line);border-radius:22px;
+  padding:clamp(1.6rem,4vw,2.4rem);box-shadow:var(--shadow);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap;}
+.form-row input{
+  flex:1;min-width:180px;font-family:inherit;font-size:.94rem;padding:.68rem 1rem;
+  border-radius:999px;border:1.5px solid var(--line);background:#fbfcff;color:var(--ink);
+}
+.form-row input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,91,211,.14);}
+.form-msg{font-size:.88rem;margin-top:.7rem;color:#1d7a45;min-height:1.2em;font-weight:700;}
+
+/* 页脚 */
+.footer{
+  background:#141c33;color:#b9c6e2;padding:clamp(2rem,5vw,3rem) 0 1.4rem;margin-top:1.5rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.footer a{color:#b9c6e2;}
+.footer a:hover{color:#fff;}
+.footer li{margin-bottom:.45rem;font-size:.9rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#8d9bbb;
+}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:80;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.15rem;font-weight:800;
+  box-shadow:0 8px 22px rgba(47,91,211,.4);
+  opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:opacity .3s,transform .3s,visibility .3s,background .25s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+.to-top:hover{background:var(--accent);}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1b2233;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;box-shadow:0 10px 26px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+  .grid-3,.review-grid{grid-template-columns:repeat(2,1fr);}
+  .timeline{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:repeat(2,1fr);}
+  .quote-band,.subscribe{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:var(--brand-deep);flex-direction:column;gap:.2rem;padding:.8rem 5vw 1rem;
+    box-shadow:0 14px 26px rgba(15,30,80,.3);border-radius:0 0 18px 18px;
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.6rem .8rem;border-radius:12px;}
+  .topbar-inner{position:relative;}
+  .grid-3,.grid-2,.review-grid,.timeline{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.5rem;}
+  .stat{padding:.6rem .55rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .section{padding:2.2rem 0;}
+}
+@media (max-width:420px){
+  .hero-stats{grid-template-columns:1fr;}
+  .btn{width:100%;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container topbar-inner">
+    <a href="#top" class="logo">九一果冻麻花</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#flavor" class="active">口味系列</a>
+      <a href="#craft">工艺解析</a>
+      <a href="#guide">选购指南</a>
+      <a href="#news">品牌资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">门店与联系</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-tag">手工现炸 · 当日封盒</span>
+        <h1 id="heroTitle">九一果冻麻花：酥脆与清甜之间的一口平衡</h1>
+        <p class="hero-lead">九一果冻麻花坚持小锅低温慢炸、次日回油定型，把传统麻花的酥香与果冻夹心的清甜放在同一口里咬开。每一根九一果冻麻花都来自可追溯的原料批次，出盒前完成三次品控抽检。</p>
+        <div class="hero-actions">
+          <a href="#flavor" class="btn btn-primary">查看口味系列</a>
+          <a href="#guide" class="btn btn-ghost">阅读选购指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>12 年</b><span>九一果冻麻花工艺沉淀</span></div>
+          <div class="stat"><b>6 大</b><span>果冻夹心风味线</span></div>
+          <div class="stat"><b>36 小时</b><span>从和面到封盒</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=70" alt="九一果冻麻花手工酥脆麻花与果冻夹心成品摆盘" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="flavor" aria-labelledby="flavorTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Flavor Series</span>
+        <h2 id="flavorTitle">九一果冻麻花口味系列一览</h2>
+        <p>六条风味线覆盖清甜、微酸、坚果与茶香四类口感方向。点击下方标签筛选，或直接输入关键词查找你想要的九一果冻麻花产品。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索口味，如：荔枝、抹茶、礼盒" aria-label="搜索九一果冻麻花口味">
+        </div>
+        <button class="chip on" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="清甜" type="button">清甜果冻</button>
+        <button class="chip" data-filter="茶香" type="button">茶香系</button>
+        <button class="chip" data-filter="坚果" type="button">坚果系</button>
+        <button class="chip" data-filter="礼盒" type="button">礼盒装</button>
+      </div>
+
+      <div class="grid-3" id="flavorGrid">
+        <article class="card" data-tag="清甜 礼盒">
+          <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=700&q=70" alt="九一果冻麻花荔枝清甜果冻夹心礼盒" loading="lazy" width="700" height="438">
+          <h3>荔枝清甜果冻麻花</h3>
+          <p>入口先是麻花的脆，随后荔枝果冻在齿间化开，甜度控制在入口不腻的区间，是九一果冻麻花最常被回购的一款。</p>
+          <div class="meta"><span class="badge">清甜</span><span>净含量 260g</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" data-count="128">♥ 喜欢 128</button>
+            <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="茶香 礼盒">
+          <img src="https://images.unsplash.com/photo-1517931508127-c1d4f6f5c8a0?auto=format&fit=crop&w=700&q=70" alt="九一果冻麻花抹茶茶香夹心麻花礼盒装" loading="lazy" width="700" height="438">
+          <h3>抹茶茶香果冻麻花</h3>
+          <p>选用春摘抹茶研磨粉融入面坯，再搭配抹茶冻夹心，茶香先至奶香随后，适合搭配清饮与早餐时段。</p>
+          <div class="meta"><span class="badge">茶香</span><span>净含量 240g</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" data-count="96">♥ 喜欢 96</button>
+            <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="坚果">
+          <img src="https://images.unsplash.com/photo-1568051243851-f9b136146e97?auto=format&fit=crop&w=700&q=70" alt="九一果冻麻花榛子坚果碎粒夹心麻花" loading="lazy" width="700" height="438">
+          <h3>榛子坚果果冻麻花</h3>
+          <p>榛子碎在拉条环节嵌入面体，果冻夹层选用榛果风味，咬下时先脆后醇，是九一果冻麻花坚果线的主打。</p>
+          <div class="meta"><span class="badge">坚果</span><span>净含量 280g</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" data-count="154">♥ 喜欢 154</button>
+            <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="清甜">
+          <img src="https://images.unsplash.com/photo-1481391319762-47dff72954d9?auto=format&fit=crop&w=700&q=70" alt="九一果冻麻花白桃果汁冻夹心独立小包装" loading="lazy" width="700" height="438">
+          <h3>白桃果汁冻麻花</h3>
+          <p>白桃果汁熬制的果冻夹心透亮见光，酸度轻盈，冷藏后口感更佳，是夏季九一果冻麻花的推荐搭配。</p>
+          <div class="meta"><span class="badge">清甜</span><span>净含量 220g</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" data-count="88">♥ 喜欢 88</button>
+            <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="茶香 坚果">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=700&q=70" alt="九一果冻麻花焙茶坚果风味麻花与热茶搭配" loading="lazy" width="700" height="438">
+          <h3>焙茶坚果麻花</h3>
+          <p>焙火茶的焦香与核桃颗粒形成双层口感，甜度低于同类产品，适合偏爱少甜口味的食客。</p>
+          <div class="meta"><span class="badge">茶香</span><span>净含量 250g</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" data-count="73">♥ 喜欢 73</button>
+            <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="礼盒 清甜">
+          <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=700&q=70" alt="九一果冻麻花六味合装礼盒外包装展示" loading="lazy" width="700" height="438">
+          <h3>六味合装果冻麻花礼盒</h3>
+          <p>把六条风味线各取小份装入同一礼盒，盒内附口味卡与食用建议，是九一果冻麻花节庆赠礼的常见选择。</p>
+          <div class="meta"><span class="badge">礼盒</span><span>净含量 760g</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" data-count="211">♥ 喜欢 211</button>
+            <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button">⧉ 复制链接</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的九一果冻麻花口味，试试「荔枝」「抹茶」「礼盒」等关键词。</p>
+    </div>
+  </section>
+
+  <section class="section" id="craft" aria-labelledby="craftTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Craft &amp; Process</span>
+        <h2 id="craftTitle">九一果冻麻花的四道关键工序</h2>
+        <p>九一果冻麻花的口感动线由四道工序共同决定：和面醒发、搓条成型、低温慢炸、夹心灌装。任何一步的时间偏差都会直接改变脆度与回甘。</p>
+      </div>
+
+      <div class="timeline">
+        <div class="step">
+          <div class="num">01</div>
+          <h3>和面醒发</h3>
+          <p>高筋与低筋粉按比例配比，加入果酵母种后低温醒发六小时，让面筋形成稳定网络，为后续的酥脆打底。</p>
+        </div>
+        <div class="step">
+          <div class="num">02</div>
+          <h3>搓条成型</h3>
+          <p>手工搓条并三次对折，条体粗细由经验师傅逐一称重校准，确保九一果冻麻花每根受热均匀。</p>
+        </div>
+        <div class="step">
+          <div class="num">03</div>
+          <h3>低温慢炸</h3>
+          <p>油温分段控制，前段定型后段上色，出锅静置回油，麻花外皮保持薄脆而不发硬。</p>
+        </div>
+        <div class="step">
+          <div class="num">04</div>
+          <h3>夹心灌装</h3>
+          <p>果冻夹心在恒温环境下灌入，随后快速冷却封口，避免水汽返潮影响九一果冻麻花的脆度。</p>
+        </div>
+      </div>
+
+      <div class="quote-band" style="margin-top:2rem">
+        <div>
+          <h2>为什么九一果冻麻花要做夹心分区</h2>
+          <p>把果冻夹心集中在麻花中段而非通体灌注，是为了保证两端始终干爽酥脆，中间一口才有清甜爆发。这种结构让九一果冻麻花既保留麻花的骨架感，也获得了果冻的湿润层次。</p>
+        </div>
+        <ul class="quote-list">
+          <li>· 两端干燥，入口即碎不留渣</li>
+          <li>· 中段夹心，甜度集中不腻口</li>
+          <li>· 独立小包装，开袋后不易受潮</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Buying Guide</span>
+        <h2 id="guideTitle">九一果冻麻花选购指南</h2>
+        <p>选购时可以从食用场景、甜度偏好与保存条件三个维度判断。以下建议基于长期复购顾客的反馈整理，帮助快速缩小选择范围。</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <h3>按场景选</h3>
+          <p>早餐与办公室加餐可选独立小包装的单味款，随手取用不占地方；走亲访友或节庆赠礼，六味合装九一果冻麻花礼盒更体面，盒内附口味卡便于对方自行挑选。</p>
+        </article>
+        <article class="card">
+          <h3>按甜度选</h3>
+          <p>若偏好低甜，建议从焙茶坚果与抹茶茶香两条线入门；喜欢清爽果酸则选白桃果汁冻与荔枝清甜款，这两款冷藏后风味更突出。</p>
+        </article>
+        <article class="card">
+          <h3>按保存方式选</h3>
+          <p>九一果冻麻花拆封后建议在七日内食用完毕；未拆封常温阴凉处存放即可，夏季高温时可短期冷藏，回温十分钟再吃口感更佳。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Brand News</span>
+        <h2 id="newsTitle">九一果冻麻花品牌资讯与口碑</h2>
+        <p>记录九一果冻麻花的原料合作、季节限定与顾客反馈，所有内容均可作为选购参考。</p>
+      </div>
+
+      <div class="grid-2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=70" alt="九一果冻麻花冬季限定口味研发现场" loading="lazy" width="800" height="500">
+          <h3>2026 冬季限定：焙茶与烤栗双味上市</h3>
+          <p>今年冬季九一果冻麻花新增烤栗风味，选用当季栗泥与果冻夹层结合，焙茶线的甜度下调约一成。两款限定口味从十二月起在门店与线上同步供应，预计持续到次年二月。</p>
+          <div class="meta"><span class="badge">季节限定</span><span>2026-12</span></div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1464305795204-6f5bbfc7fb81?auto=format&fit=crop&w=800&q=70" alt="九一果冻麻花门店柜台陈列与顾客选购" loading="lazy" width="800" height="500">
+          <h3>九一果冻麻花新增低温锁鲜封盒线</h3>
+          <p>为降低运输过程中的受潮率，九一果冻麻花在包装环节引入低温锁鲜封盒线，封盒后氧气残留量下降明显，礼盒长途寄送的口感一致性得到提升，客诉反馈下降。</p>
+          <div class="meta"><span class="badge">供应链</span><span>2026-11</span></div>
+        </article>
+      </div>
+
+      <h3 style="margin-top:2.2rem">顾客对九一果冻麻花的真实感受</h3>
+      <div class="review-grid" style="margin-top:.9rem">
+        <div class="review">
+          <div class="stars">★★★★★</div>
+          <p>礼盒寄到外地，麻花一点没受潮，果冻夹心还是弹的。家里老人爱吃，说比常买的麻花轻巧不噎。</p>
+          <div class="reviewer">— 陈女士，复购第 5 次</div>
+        </div>
+        <div class="review">
+          <div class="stars">★★★★★</div>
+          <p>最喜欢抹茶那款，茶味不冲，配上咖啡刚好。办公室下午一起分着吃，同事都问链接。</p>
+          <div class="reviewer">— 林先生，办公室常客</div>
+        </div>
+        <div class="review">
+          <div class="stars">★★★★☆</div>
+          <p>榛子款坚果粒给得实在，就是甜度对我略高，建议能吃少甜的直接选焙茶款，更合适。</p>
+          <div class="reviewer">— 周小姐，口味测评爱好者</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于九一果冻麻花的常见问题</h2>
+        <p>以下问题来自门店与线上咨询的集中反馈，点击问题可展开查看说明。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">九一果冻麻花为什么不会很快变软？<span class="chev">▾</span></button>
+          <div class="faq-a"><p>夹心只灌入麻花中段，两端保持干燥酥脆；同时采用独立小包装并配合低温锁鲜封盒，减少了水汽与氧气的接触。拆封后仍建议尽快食用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">九一果冻麻花含有哪些常见原料？<span class="chev">▾</span></button>
+          <div class="faq-a"><p>主体为小麦粉、植物油、糖与酵母种，果冻夹心由果汁或茶粉、食用胶体与糖调配而成。具体配料表随口味不同而变化，包装侧面均有完整标注。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">礼盒装与单味装有什么区别？<span class="chev">▾</span></button>
+          <div class="faq-a"><p>礼盒装为六条风味线各取小份，净含量约 760g，附口味卡与食用建议，适合赠礼；单味装聚焦单一风味，方便日常食用与囤货。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以冷冻保存九一果冻麻花吗？<span class="chev">▾</span></button>
+          <div class="faq-a"><p>不建议长时间冷冻。低温会改变果冻夹心的弹性结构，回温后口感偏松散。夏季如需存放，可短期冷藏并在回温十分钟后食用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">九一果冻麻花支持企业定制礼盒吗？<span class="chev">▾</span></button>
+          <div class="faq-a"><p>支持。可在外盒印制定制信息，并调整盒内口味组合。建议提前二十个工作日沟通，以便安排原料与包装排期。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="subscribe">
+        <div>
+          <h2 id="contactTitle" style="margin-bottom:.5rem">订阅九一果冻麻花新品与门店通知</h2>
+          <p style="color:var(--ink-soft)">留下邮箱即可接收季节限定、门店活动与口味上新信息，我们不会发送无关内容，也可随时退订。</p>
+          <ul style="font-size:.92rem;color:var(--ink-soft)">
+            <li>· 官方旗舰店：九一果冻麻花品牌直营</li>
+            <li>· 客服时间：每日 09:00 — 21:00</li>
+            <li>· 地址：九一路 91 号果冻麻花工坊</li>
+          </ul>
+        </div>
+        <div>
+          <form class="form-row" id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="请输入你的邮箱" aria-label="订阅邮箱" required>
+            <button class="btn btn-primary" type="submit">立即订阅</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>九一果冻麻花</h3>
+        <p style="font-size:.9rem;color:#9aa9c9">九一果冻麻花专注手工酥脆麻花与果冻夹心的融合工艺，从选料到封盒共经三道品控抽检，让每一口都保持清甜与脆度的平衡。</p>
+      </div>
+      <div>
+        <h3>产品</h3>
+        <ul>
+          <li><a href="#flavor">荔枝清甜果冻麻花</a></li>
+          <li><a href="#flavor">抹茶茶香果冻麻花</a></li>
+          <li><a href="#flavor">六味合装礼盒</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解</h3>
+        <ul>
+          <li><a href="#craft">四道关键工序</a></li>
+          <li><a href="#guide">选购指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li>客服：09:00 — 21:00</li>
+          <li>地址：九一路 91 号工坊</li>
+          <li>合作：brand@91guodongmashua.cn</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 九一果冻麻花 品牌官网 · 手工果冻麻花与礼盒制作</span>
+      <span>本页面内容为九一果冻麻花品牌展示信息</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  navLinks.forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* 搜索与标签筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#flavorGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag') || '';
+      var text = card.textContent.toLowerCase();
+      var tagOk = (currentTag === 'all') || tag.indexOf(currentTag) !== -1;
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var ok = tagOk && kwOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.classList.toggle('show', shown === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      currentTag = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 180);
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var now = liked ? base + 1 : base;
+      btn.textContent = (liked ? '♥ 已喜欢 ' : '♥ 喜欢 ') + now;
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      showToast(faved ? '已加入九一果冻麻花收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.card');
+      var title = card ? card.querySelector('h3').textContent : '九一果冻麻花';
+      var url = location.href.split('#')[0] + '#flavor';
+      var text = title + ' — 九一果冻麻花 ' + url;
+      function done(){
+        btn.textContent = '✓ 已复制';
+        setTimeout(function(){ btn.textContent = '⧉ 复制链接'; }, 1800);
+        showToast('链接已复制，可分享给好友');
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(function(){
+          showToast('当前环境不支持自动复制，请手动复制地址');
+        });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); done(); }
+        catch(err){ showToast('当前环境不支持自动复制，请手动复制地址'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = (subEmail.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val);
+    if(!ok){
+      formMsg.style.color = '#c8254a';
+      formMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      return;
+    }
+    formMsg.style.color = '#1d7a45';
+    formMsg.textContent = '订阅成功，九一果冻麻花新品与门店通知将发送至 ' + val;
+    subEmail.value = '';
+    showToast('订阅成功，感谢关注九一果冻麻花');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.91guodongmashua.example/#website",
+      "url": "https://www.91guodongmashua.example/",
+      "name": "九一果冻麻花",
+      "description": "九一果冻麻花官方品牌站，专注手工果冻麻花与麻花礼盒制作。",
+      "inLanguage": "zh-CN",
+      "publisher": { "@id": "https://www.91guodongmashua.example/#brand" }
+    },
+    {
+      "@type": "Brand",
+      "@id": "https://www.91guodongmashua.example/#brand",
+      "name": "九一果冻麻花",
+      "alternateName": ["九一麻花", "手工果冻麻花"],
+      "description": "九一果冻麻花是一支专注手工酥脆麻花与果冻夹心融合工艺的甜品品牌。",
+      "logo": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=400&q=70",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "九一路 91 号果冻麻花工坊",
+        "addressLocality": "九一"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.91guodongmashua.example/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "九一果冻麻花为什么不会很快变软？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "夹心只灌入麻花中段，两端保持干燥酥脆；同时采用独立小包装并配合低温锁鲜封盒，减少水汽与氧气接触。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "九一果冻麻花含有哪些常见原料？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "主体为小麦粉、植物油、糖与酵母种，果冻夹心由果汁或茶粉、食用胶体与糖调配而成，具体配料随口味不同变化。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "礼盒装与单味装有什么区别？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "礼盒装为六条风味线各取小份，净含量约 760g，附口味卡，适合赠礼；单味装聚焦单一风味，方便日常食用。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
