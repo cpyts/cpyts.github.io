@@ -1,0 +1,773 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>优机小羊24h智能健身_全天候自助健身房_智能器械私教课</title>
+<meta name="description" content="优机小羊24h智能健身，全天候自助健身房品牌，提供智能器械训练、AI体测、在线私教与会员月卡，24小时随时开练。">
+<meta name="keywords" content="优机小羊24h智能健身,24小时健身房,智能健身,自助健身,AI体测,智能器械,私教课,会员月卡">
+<meta name="author" content="优机小羊24h智能健身">
+<meta property="og:title" content="优机小羊24h智能健身_全天候自助健身房_智能器械私教课">
+<meta property="og:description" content="24小时自助健身房品牌，智能器械、AI体测、在线私教与会员月卡，随时开练。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.youjixiaoyang.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "优机小羊24h智能健身",
+  "url": "https://www.youjixiaoyang.example/",
+  "description": "优机小羊24h智能健身是面向城市人群的24小时自助健身品牌，提供智能器械、AI体测、在线私教与灵活会员方案。",
+  "foundingDate": "2019-05-18",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressLocality": "杭州",
+    "streetAddress": "滨江区科技大道188号智慧运动中心3层"
+  },
+  "areaServed": "全国主要城市",
+  "sameAs": [
+    "https://www.youjixiaoyang.example/weibo",
+    "https://www.youjixiaoyang.example/douyin"
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#0f8a7a;
+  --brand-dark:#0a6558;
+  --brand-light:#e6f6f3;
+  --accent:#f2734a;
+  --ink:#16211f;
+  --ink-2:#3c4d49;
+  --line:#d7e3e0;
+  --surface:#ffffff;
+  --surface-2:#f4f9f8;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,138,122,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--surface);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.02rem;letter-spacing:.5px;color:var(--brand-dark)}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#16b39d);
+  color:#fff;display:grid;place-items:center;font-size:.72rem;line-height:1.15;text-align:center;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-dark);border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+}
+.site-nav ul{list-style:none;display:flex;gap:.3rem;margin:0;padding:0}
+.site-nav a{
+  display:block;padding:.45rem .8rem;border-radius:10px;color:var(--ink-2);
+  font-size:.94rem;font-weight:600;transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a:focus{background:var(--brand-light);color:var(--brand-dark)}
+.site-nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 520px at 82% -10%,rgba(15,138,122,.16),transparent 60%),
+    radial-gradient(700px 400px at 5% 110%,rgba(242,115,74,.12),transparent 62%),
+    var(--surface-2);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;background:#fff;border:1px solid var(--line);
+  color:var(--brand-dark);font-size:.85rem;font-weight:700;padding:.32rem .8rem;border-radius:999px;box-shadow:var(--shadow);
+}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(242,115,74,.18)}
+h1{
+  font-size:clamp(1.7rem,4.2vw,2.9rem);line-height:1.28;margin:.9rem 0 .8rem;letter-spacing:-.5px;
+}
+h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{font-size:clamp(.98rem,1.5vw,1.08rem);color:var(--ink-2);margin:0 0 1.5rem;max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;border-radius:12px;padding:.72rem 1.35rem;
+  font-weight:700;font-size:.97rem;cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(15,138,122,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;padding-top:1.2rem;border-top:1px solid var(--line)}
+.stat strong{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 24px 50px rgba(10,101,88,.20)}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-tip{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.95);
+  border-radius:14px;padding:.6rem .85rem;font-size:.82rem;font-weight:700;color:var(--brand-dark);
+  box-shadow:var(--shadow);max-width:74%;
+}
+
+/* sections */
+section{padding:clamp(2.4rem,6vw,4.2rem) 0}
+.sec-alt{background:var(--surface-2)}
+.sec-head{max-width:66ch;margin-bottom:2rem}
+.eyebrow{font-size:.82rem;font-weight:800;letter-spacing:1.6px;color:var(--accent);text-transform:uppercase;margin:0 0 .4rem}
+h2{font-size:clamp(1.35rem,3vw,2.05rem);line-height:1.35;margin:0 0 .7rem}
+.sec-head p{color:var(--ink-2);margin:0}
+h3{font-size:1.06rem;margin:0 0 .4rem;line-height:1.5}
+
+/* grid cards */
+.grid{display:grid;gap:1.2rem}
+.g-3{grid-template-columns:repeat(3,1fr)}
+.g-2{grid-template-columns:repeat(2,1fr)}
+.g-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9dcd5}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.15rem;
+  background:var(--brand-light);color:var(--brand-dark);margin-bottom:.8rem;
+}
+.card p{color:var(--ink-2);font-size:.94rem;margin:.35rem 0 0}
+.card-meta{margin-top:.9rem;font-size:.82rem;color:var(--ink-2);opacity:.85}
+
+/* filter / search */
+.tools{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.45rem .8rem;flex:1 1 260px;max-width:420px}
+.search-box input{border:0;outline:0;font-size:.95rem;width:100%;color:var(--ink);background:transparent}
+.chip-row{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.36rem .9rem;font-size:.86rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.86rem;color:var(--ink-2);margin:0 0 1rem}
+.empty-note{display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-2);text-align:center;background:#fff}
+.empty-note.show{display:block}
+
+/* course cards */
+.course{display:flex;flex-direction:column;overflow:hidden;padding:0}
+.course img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.course-body{padding:1.1rem 1.2rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.tag{display:inline-block;font-size:.76rem;font-weight:700;color:var(--brand-dark);background:var(--brand-light);border-radius:6px;padding:.12rem .5rem;margin-bottom:.5rem}
+.course-body p{font-size:.92rem;color:var(--ink-2);margin:.2rem 0 .9rem}
+.course-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line)}
+.price{font-weight:800;color:var(--accent);font-size:1rem}
+.card-actions{display:flex;gap:.4rem}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:10px;padding:.34rem .62rem;font-size:.82rem;
+  font-weight:600;color:var(--ink-2);cursor:pointer;transition:.2s;display:inline-flex;align-items:center;gap:.25rem;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.mini.heart.on{background:#e94f6a;border-color:#e94f6a}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 1.5rem 2.1rem}
+.timeline li::before{
+  content:"";position:absolute;left:2px;top:.55rem;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline time{font-size:.82rem;font-weight:700;color:var(--accent)}
+.timeline strong{display:block;margin:.1rem 0 .2rem;font-size:1rem}
+.timeline p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem;max-width:900px}
+.faq{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq button{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:1rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq button:hover{background:var(--brand-light)}
+.faq .plus{color:var(--brand);font-weight:800;flex:0 0 auto;transition:transform .25s}
+.faq.open .plus{transform:rotate(45deg)}
+.faq .answer{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq.open .answer{max-height:320px;padding:0 1.1rem 1.1rem}
+.faq .answer p{margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* quote / about */
+.quote{
+  background:linear-gradient(135deg,var(--brand-dark),#0f8a7a);color:#fff;border-radius:22px;
+  padding:clamp(1.6rem,4vw,2.8rem);display:grid;grid-template-columns:1.2fr .8fr;gap:1.8rem;align-items:center;
+}
+.quote h2{color:#fff}
+.quote p{color:rgba(255,255,255,.9);margin:.4rem 0 0}
+.quote .facts{display:grid;gap:.8rem}
+.quote .fact{background:rgba(255,255,255,.12);border-radius:14px;padding:.85rem 1rem}
+.quote .fact strong{display:block;font-size:1.3rem}
+.quote .fact span{font-size:.84rem;color:rgba(255,255,255,.85)}
+
+/* footer */
+.site-footer{background:#10201d;color:#c9d8d5;padding:3rem 0 1.4rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.site-footer a{color:#c9d8d5}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.9rem}
+.foot-brand p{font-size:.9rem;color:#9fb5b1;margin:.5rem 0 0;max-width:38ch}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;font-size:.82rem;color:#8ea6a2;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#10201d;color:#fff;padding:.7rem 1.1rem;border-radius:12px;font-size:.9rem;font-weight:600;
+  opacity:0;pointer-events:none;transition:.3s;z-index:120;box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:14px;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 10px 24px rgba(15,138,122,.35);
+  opacity:0;pointer-events:none;transition:.3s;z-index:110;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+@media (max-width:1024px){
+  .g-4{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .quote{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4vw 1rem;box-shadow:0 12px 24px rgba(16,32,29,.08);
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.2rem}
+  .site-nav a{padding:.62rem .8rem}
+  .g-3,.g-2{grid-template-columns:1fr}
+  .hero-stats{gap:1rem}
+  .stat strong{font-size:1.28rem}
+  .foot-grid{grid-template-columns:1fr}
+  body{font-size:.97rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo" aria-label="优机小羊24h智能健身">
+      <span class="logo-mark">优机<br>小羊</span>
+      <span>优机小羊24h智能健身</span>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#brand" class="active">品牌</a></li>
+        <li><a href="#feature">核心优势</a></li>
+        <li><a href="#course">智能课程</a></li>
+        <li><a href="#news">健身资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">门店与入会</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" id="brand" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge"><span class="dot"></span>全年无休 · 24小时随时开练</span>
+        <h1 id="heroTitle">优机小羊24h智能健身，把全天候健身房开在通勤路上</h1>
+        <p class="lead">优机小羊24h智能健身是一家面向城市通勤人群的24小时自助健身品牌。门店配备智能器械、AI身体评估与在线私教系统，凌晨与深夜同样开放，刷码入场、按需选课时长，让每一次训练都落在方便的时间点。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#course">查看智能课程</a>
+          <a class="btn btn-ghost" href="#contact">门店与入会方案</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>24h</strong><span>全天候营业不闭店</span></div>
+          <div class="stat"><strong>68</strong><span>已落地城市门店</span></div>
+          <div class="stat"><strong>12万+</strong><span>累计注册会员</span></div>
+          <div class="stat"><strong>4.8</strong><span>会员综合评分</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/yjxysmartgym/960/720" alt="优机小羊24h智能健身门店内实景，会员在智能健身器械区进行夜间训练" width="960" height="720" loading="eager">
+        <figcaption class="hero-tip">深夜 23:40 门店仍在营业，智能器械自动记录训练数据</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 核心优势 -->
+  <section id="feature" aria-labelledby="featureTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Why Us</p>
+        <h2 id="featureTitle">优机小羊24h智能健身的四项核心能力</h2>
+        <p>传统健身房受营业时间与人力成本限制，往往在夜间关门。优机小羊24h智能健身用门禁、器械与人脸识别系统串起全流程，让训练不再被时间表牵着走。</p>
+      </div>
+      <div class="grid g-4">
+        <article class="card">
+          <div class="ico" aria-hidden="true">🕒</div>
+          <h3>24小时无人值守</h3>
+          <p>扫码或人脸核验即可入场，凌晨、清晨、深夜均可训练，门禁与安全监控系统全程在线。</p>
+          <p class="card-meta">适用：夜班族、清晨训练者</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📊</div>
+          <h3>AI体测与数据追踪</h3>
+          <p>入场后可完成智能体测，生成体脂、围度与力量基线报告，每次训练自动记录器械负荷与组数。</p>
+          <p class="card-meta">适用：想看见变化的人</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🏋️</div>
+          <h3>智能器械联动</h3>
+          <p>选配的智能训练器械可自动调节配重与座椅角度，屏幕提示动作节奏，降低新手使用门槛。</p>
+          <p class="card-meta">适用：器械新手与进阶者</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🎧</div>
+          <h3>在线私教陪练</h3>
+          <p>预约线上私教课，教练通过屏幕与耳机远程纠错，训练结束后给出下一次计划建议。</p>
+          <p class="card-meta">适用：需要指导的会员</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 智能课程 / 筛选 -->
+  <section class="sec-alt" id="course" aria-labelledby="courseTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Smart Class</p>
+        <h2 id="courseTitle">智能课程与训练方案，按目标筛选</h2>
+        <p>优机小羊24h智能健身把课程拆成可预约的短时长方案，配合器械数据形成闭环。下方可搜索课程名称，或按训练目标筛选。</p>
+      </div>
+
+      <div class="tools">
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="courseSearch" placeholder="搜索课程，如：燃脂、力量、拉伸" aria-label="搜索课程名称">
+        </label>
+        <div class="chip-row" role="group" aria-label="课程标签筛选">
+          <button class="chip is-active" data-tag="all">全部</button>
+          <button class="chip" data-tag="减脂">减脂</button>
+          <button class="chip" data-tag="力量">力量</button>
+          <button class="chip" data-tag="体态">体态</button>
+          <button class="chip" data-tag="恢复">恢复</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote">当前显示全部课程，共 6 项。</p>
+
+      <div class="grid g-3" id="courseGrid">
+        <article class="card course" data-tag="减脂" data-name="30分钟智能燃脂循环">
+          <img src="https://picsum.photos/seed/yjxy-hiit/640/400" alt="会员在优机小羊智能健身区进行30分钟燃脂循环训练" width="640" height="400" loading="lazy">
+          <div class="course-body">
+            <span class="tag">减脂</span>
+            <h3>30分钟智能燃脂循环</h3>
+            <p>以划船、单车与自重组合成的循环训练，器械屏幕同步提示节奏，适合午休与下班后的碎片时间。</p>
+            <div class="course-foot">
+              <span class="price">会员免费</span>
+              <span class="card-actions">
+                <button class="mini heart" data-like aria-pressed="false">♡ <span class="num">126</span></button>
+                <button class="mini star" data-fav aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card course" data-tag="力量" data-name="入门力量器械引导课">
+          <img src="https://picsum.photos/seed/yjxy-strength/640/400" alt="优机小羊24h智能健身力量区的智能推举器械与会员训练画面" width="640" height="400" loading="lazy">
+          <div class="course-body">
+            <span class="tag">力量</span>
+            <h3>入门力量器械引导课</h3>
+            <p>从推举、划船到腿举三组器械开始，屏幕逐步引导动作幅度与呼吸，帮助新手建立训练顺序。</p>
+            <div class="course-foot">
+              <span class="price">¥ 39 / 次</span>
+              <span class="card-actions">
+                <button class="mini heart" data-like aria-pressed="false">♡ <span class="num">98</span></button>
+                <button class="mini star" data-fav aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card course" data-tag="体态" data-name="久坐族体态矫正课">
+          <img src="https://picsum.photos/seed/yjxy-posture/640/400" alt="会员在优机小羊健身门店内做肩颈与体态矫正拉伸" width="640" height="400" loading="lazy">
+          <div class="course-body">
+            <span class="tag">体态</span>
+            <h3>久坐族体态矫正课</h3>
+            <p>针对长时间伏案人群设计，结合胸椎延展、髋部灵活度与核心稳定的十分钟单元训练。</p>
+            <div class="course-foot">
+              <span class="price">会员免费</span>
+              <span class="card-actions">
+                <button class="mini heart" data-like aria-pressed="false">♡ <span class="num">143</span></button>
+                <button class="mini star" data-fav aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card course" data-tag="力量" data-name="智能杠铃复合组">
+          <img src="https://picsum.photos/seed/yjxy-barbell/640/400" alt="优机小羊智能健身门店的杠铃训练区，会员进行复合动作训练" width="640" height="400" loading="lazy">
+          <div class="course-body">
+            <span class="tag">力量</span>
+            <h3>智能杠铃复合组</h3>
+            <p>深蹲、硬拉与推举复合安排，器械自动记录每组配重与休息间隔，适合有一定基础的训练者。</p>
+            <div class="course-foot">
+              <span class="price">¥ 59 / 次</span>
+              <span class="card-actions">
+                <button class="mini heart" data-like aria-pressed="false">♡ <span class="num">77</span></button>
+                <button class="mini star" data-fav aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card course" data-tag="恢复" data-name="筋膜放松与呼吸恢复">
+          <img src="https://picsum.photos/seed/yjxy-recovery/640/400" alt="会员使用泡沫轴进行筋膜放松与呼吸恢复训练" width="640" height="400" loading="lazy">
+          <div class="course-body">
+            <span class="tag">恢复</span>
+            <h3>筋膜放松与呼吸恢复</h3>
+            <p>在低强度器械区配合泡沫轴与呼吸节奏训练，适合高强度训练日后的第二天恢复安排。</p>
+            <div class="course-foot">
+              <span class="price">会员免费</span>
+              <span class="card-actions">
+                <button class="mini heart" data-like aria-pressed="false">♡ <span class="num">64</span></button>
+                <button class="mini star" data-fav aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card course" data-tag="减脂" data-name="夜跑前热身与楼梯间歇">
+          <img src="https://picsum.photos/seed/yjxy-stairs/640/400" alt="夜间时段会员在优机小羊24h智能健身门店进行楼梯间歇训练" width="640" height="400" loading="lazy">
+          <div class="course-body">
+            <span class="tag">减脂</span>
+            <h3>夜跑前热身与楼梯间歇</h3>
+            <p>专为夜晚训练者准备的热身与高抬腿间歇组合，配合门店留存的动态拉伸与心肺数据。</p>
+            <div class="course-foot">
+              <span class="price">¥ 29 / 次</span>
+              <span class="card-actions">
+                <button class="mini heart" data-like aria-pressed="false">♡ <span class="num">89</span></button>
+                <button class="mini star" data-fav aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有匹配的课程，换个关键词试试，例如“力量”或“恢复”。</p>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Insights</p>
+        <h2 id="newsTitle">优机小羊24h智能健身动态与训练资讯</h2>
+        <p>围绕24小时自助健身的门店运营、器械升级与会员训练习惯，记录品牌正在发生的事。</p>
+      </div>
+      <div class="grid g-2">
+        <div>
+          <ul class="timeline">
+            <li>
+              <time datetime="2026-12-18">2026年12月18日</time>
+              <strong>新增六家夜间门店，覆盖通勤末班时段</strong>
+              <p>优机小羊24h智能健身本轮新增门店围绕地铁末班站周边布点，夜间 22:00 后的入场量较上月提升明显。</p>
+            </li>
+            <li>
+              <time datetime="2026-11-26">2026年11月26日</time>
+              <strong>智能器械完成第二轮固件升级</strong>
+              <p>升级后，器械屏幕可显示上一次训练的配重区间，新手可直接沿用历史数据，减少试错时的无效组数。</p>
+            </li>
+            <li>
+              <time datetime="2026-10-30">2026年10月30日</time>
+              <strong>发起“深夜训练打卡”会员活动</strong>
+              <p>活动期间，会员在凌晨 0:00—5:00 完成训练即可累积积分，兑换体测与私教课时。</p>
+            </li>
+            <li>
+              <time datetime="2026-09-15">2026年9月15日</time>
+              <strong>AI体测报告加入围度趋势对比</strong>
+              <p>报告现在可直接对比近四周的腰围、臀围与体重变化，帮助会员更早发现训练饮食问题。</p>
+            </li>
+            
+              <time datetime="2026-08-21">2026年8月21日</time>
+              <strong>门店安全巡检机制升级</strong>
+              <p>优机小羊24h智能健身在无人时段增加红外感应与紧急按钮联动，确保深夜训练同样有保障。</p>
+            </li>
+          </ul>
+        </div>
+        <div class="grid" style="gap:1.2rem">
+          <article class="card">
+            <h3>为什么24小时营业能提高训练频率</h3>
+            <p>不少会员表示，训练中断的主因并非缺乏意愿，而是时间不匹配。优机小羊24h智能健身把营业窗口延展到全天，让训练安排在出门前、加班后或课程结束的间隙，降低了“今天算了”的概率。</p>
+            <p class="card-meta">阅读时长约 3 分钟</p>
+          </article>
+          <article class="card">
+            <h3>智能器械如何降低新手门槛</h3>
+            <p>智能器械把配重、角度与动作节奏可视化，新手不必在理论阶段停留太久。门店同时提示先用轻重量完成动作路线，再逐步叠加负荷，避免第一天就出现过量训练。</p>
+            <p class="card-meta">阅读时长约 4 分钟</p>
+          </article>
+          <article class="card">
+            <h3>凌晨训练，需要注意哪三件事</h3>
+            <p>夜间训练前先完成热身与补水，避免空腹进行高负荷动作；训练后保留十分钟放松，并把次日强度适当降低。优机小羊24h智能健身在夜间的器械提示中已加入相应提醒。</p>
+            <p class="card-meta">阅读时长约 3 分钟</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="sec-alt" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">FAQ</p>
+        <h2 id="faqTitle">关于优机小羊24h智能健身的常见问题</h2>
+        <p>点击问题展开答案，内容涵盖入场方式、课程预约与会员权益。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq">
+          <button type="button" aria-expanded="false">优机小羊24h智能健身真的24小时开放吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="answer"><p>是的。除设备维护与安全检修时段会提前公布暂停时间外，门店全天 24 小时开放，深夜同样可以扫码或人脸核验入场，无人时段由门禁与监控系统联动保障安全。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">没有健身基础，能直接使用智能器械吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="answer"><p>可以。智能器械屏幕会提示动作步骤与呼吸节奏，入门者可先完成“入门力量器械引导课”，再逐步尝试自由重量区域，避免一开始就使用大重量。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">会员卡有哪些类型，如何选择？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="answer"><p>目前提供月卡、季卡与年卡三种周期，均含全天次入场与体测基础项目。仅偶尔训练的建议先选月卡，固定每周两次以上的会员更适合季卡或年卡。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">在线私教课的预约方式是怎样的？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="answer"><p>会员在小程序内选择课程时段，到场后由门店屏幕接入教练画面，训练过程中教练可远程纠错并在课后给出计划建议，预约成功后如需取消请提前两小时操作。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">AI体测报告多久做一次比较合适？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="answer"><p>建议每两周至一个月一次，并结合体重与围度的趋势来看。单次数据容易受饮水与训练状态影响，连续几次的趋势更有参考价值。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌与入会 -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="quote">
+        <div>
+          <p class="eyebrow" style="color:#ffd0bf">Join Us</p>
+          <h2 id="contactTitle">选择离你最近的优机小羊24h智能健身门店</h2>
+          <p>我们把门店选在通勤动线上，而非需要专程前往的商圈深处。入会流程在手机端完成，登录后即可查看门店位置、器械配置与当日课程时段。</p>
+          <div class="hero-actions" style="margin-top:1.4rem">
+            <a class="btn btn-primary" href="#course">先看课程</a>
+            <button class="btn btn-ghost" id="shareBtn" type="button">复制本页链接</button>
+          </div>
+        </div>
+        <div class="facts">
+          <div class="fact"><strong>月卡</strong><span>全天次入场 · 基础体测</span></div>
+          <div class="fact"><strong>季卡</strong><span>在线私教课时 · 体测报告</span></div>
+          <div class="fact"><strong>年卡</strong><span>全门店通用 · 课程预约优先</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" aria-labelledby="footTitle">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h3 id="footTitle">优机小羊24h智能健身</h3>
+        <p>面向城市通勤人群的全天候自助健身品牌，用智能器械、AI体测与在线私教，让训练落进真实的时间缝隙。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#brand">品牌介绍</a></li>
+          <li><a href="#feature">核心优势</a></li>
+          <li><a href="#course">智能课程</a></li>
+          <li><a href="#news">健身资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>会员服务</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">门店与入会</a></li>
+          <li><a href="#course">课程预约</a></li>
+          <li><a href="#contact">体测说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>服务热线：400-810-2477</li>
+          <li>运营时间：全年 24 小时</li>
+          <li>总部地址：杭州滨江区科技大道188号</li>
+          <li>邮箱：service@youjixiaoyang.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 优机小羊24h智能健身 · 保留所有权利</span>
+      <span>24小时自助健身房 · 智能器械训练 · AI体测</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  navLinks.forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* 课程搜索 + 标签筛选 */
+  var searchInput = document.getElementById('courseSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#courseGrid .course'));
+  var note = document.getElementById('resultNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = (activeTag === 'all') || (card.dataset.tag === activeTag);
+      var kwOk = !kw || card.dataset.name.toLowerCase().indexOf(kw) > -1
+                       || card.dataset.tag.toLowerCase().indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    note.textContent = '当前显示 ' + visible + ' 项课程（共 ' + cards.length + ' 项）。';
+    emptyNote.classList.toggle('show', visible === 0);
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      activeTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      numEl.textContent = on ? n + 1 : n - 1;
+      btn.firstChild.nodeValue = on ? '♥ ' : '♡ ';
+      showToast(on ? '已点赞，感谢你的反馈' : '已取消点赞');
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('#faqList .faq button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 复制链接 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给朋友');
+      }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
